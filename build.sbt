@@ -32,7 +32,7 @@ lazy val plugin = (project in file("."))
     name := "arcane-stream-microsoft-synapse-link",
     idePackagePrefix := Some("com.sneaksanddata.arcane.microsoft_synapse_link"),
 
-    libraryDependencies += "com.sneaksanddata" % "arcane-framework_3" % "2.3.2-57-gba09ea8",
+    libraryDependencies += "com.sneaksanddata" % "arcane-framework_3" % "2.4.0",
     libraryDependencies += "io.netty" % "netty-tcnative-boringssl-static" % "2.0.74.Final",
 
     // Test dependencies
@@ -40,7 +40,7 @@ lazy val plugin = (project in file("."))
     libraryDependencies += "org.scalatest" %% "scalatest-flatspec" % "3.2.20" % Test,
     libraryDependencies += "dev.zio" %% "zio-test"          % "2.1.27" % Test,
     libraryDependencies += "dev.zio" %% "zio-test-sbt"      % "2.1.27" % Test,
-    libraryDependencies += "com.sneaksanddata" % "arcane-framework-test_3" % "0.3.1-2-g404ebe4" % Test,
+    libraryDependencies += "com.sneaksanddata" % "arcane-framework-test_3" % "0.4.0" % Test,
 
 
     assembly / mainClass := Some("com.sneaksanddata.arcane.microsoft_synapse_link.main"),
